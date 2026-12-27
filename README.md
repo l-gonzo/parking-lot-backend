@@ -1,11 +1,11 @@
-# 🚗 ParkingLot
+#  ParkingLot
 
 Sistema de gestión de entradas y salidas de vehículos desarrollado en **.NET 8 / ASP.NET Core**.  
 Incluye manejo de usuarios, registros, generación de códigos de barras y reportes en PDF.
 
 ---
 
-## 📦 Requisitos previos
+## Requisitos previos
 
 Asegúrate de tener instalado en la máquina:
 
@@ -20,7 +20,7 @@ Opcional (para desarrollo):
 
 ---
 
-## 🚀 Instalación
+##  Instalación
 
 Clonar el repositorio:
 
@@ -31,7 +31,7 @@ cd ParkingLot
 Restaurar dependencias del proyecto:
 ``dotnet restore```
 
-⚙️ Configuración
+ Configuración
 
 Copiar el archivo de configuración de ejemplo:
 
@@ -53,14 +53,14 @@ Crear la base de datos y aplicar migraciones:
 dotnet ef database update
 
 
-▶️ Ejecución
+ Ejecución
 
 Para correr en modo desarrollo:
 
 dotnet run
 
 
-📂 Estructura del proyecto
+ Estructura del proyecto
 ```
 ParkingLot/
 │── Data/                # Contexto de base de datos (Entity Framework)
@@ -71,7 +71,7 @@ ParkingLot/
 │── appsettings.json     # Configuración base
 ```
 
-🛠️ Comandos útiles
+Comandos útiles
 
 Compilar el proyecto:
 dotnet build
